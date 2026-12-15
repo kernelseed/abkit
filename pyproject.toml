@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abkit"
+version = "0.1.0"
+description = "A small, tested toolkit for designing and analysing A/B tests"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy"]
+
+[tool.setuptools]
+packages = ["abkit"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
